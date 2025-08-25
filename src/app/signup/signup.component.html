@@ -1,0 +1,13 @@
+<h1>SIGUP PAGE FOR USERS</h1>
+
+<form #signupForm="ngForm" (ngSubmit)="onSubmit(signupForm)">
+    <div>
+        <label for="firstname">Firstname</label>
+        <input type="text" name="firstname" id="firstname" [(ngModel)]="user.Firstname">
+    </div>
+    <div>
+        <label for="lastname">Lastname</label>
+        <input type="text" name="lastname" id="lastname" [(ngModel)]="user.Lastname">
+    </div>
+    <button type="submit">SUBMIT</button>
+</form>

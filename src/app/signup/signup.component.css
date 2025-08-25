@@ -1,0 +1,15 @@
+h1{
+    text-align: center;
+    color: darkblue;
+}
+
+form{
+    align-content: center;
+    justify-items: center;
+    border: 2px soli darkblue;
+    background-color: green;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: normal;
+    font-size: x-large;
+    font-weight: 700;
+}
